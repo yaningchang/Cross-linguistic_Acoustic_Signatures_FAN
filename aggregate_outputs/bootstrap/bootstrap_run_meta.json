@@ -1,0 +1,22 @@
+{
+  "description": "Speaker-level bootstrap on TAUKADIAL held-out test",
+  "stratified_bootstrap": true,
+  "point_estimand": "table1_mean_seeds",
+  "seeds": [
+    0,
+    1,
+    7,
+    42,
+    123,
+    555,
+    888,
+    999,
+    1337,
+    2024
+  ],
+  "primary_config_map": {
+    "en": "time",
+    "zh": "stft",
+    "combined": "stft"
+  }
+}

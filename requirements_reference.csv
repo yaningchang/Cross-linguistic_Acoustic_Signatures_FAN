@@ -1,0 +1,13 @@
+Component,Version
+Python,3.10.18
+PyTorch,2.10.0
+torchaudio,2.10.0
+NumPy,2.2.6
+pandas,2.3.3
+SciPy,1.15.3
+scikit-learn,1.7.2
+openSMILE,2.6.0
+librosa,0.11.0
+SHAP,0.49.1
+webrtcvad,2.0.10
+Demucs (preprocessing),separate preprocessing environment; see Note text

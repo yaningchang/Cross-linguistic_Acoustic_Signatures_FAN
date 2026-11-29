@@ -1,0 +1,22 @@
+{
+  "model": "LogisticRegression",
+  "penalty": "l2",
+  "C": 1.0,
+  "class_weight": "balanced",
+  "cv_folds": 3,
+  "threshold": 0.5,
+  "seeds": [
+    0,
+    1,
+    7,
+    42,
+    123,
+    555,
+    888,
+    999,
+    1337,
+    2024
+  ],
+  "speaker_level_aggregation": "mean_recording_probability",
+  "ensemble": "mean_fold_probabilities"
+}
