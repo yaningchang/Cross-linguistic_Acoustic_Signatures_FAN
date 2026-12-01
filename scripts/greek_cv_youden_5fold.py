@@ -30,7 +30,7 @@ import pandas as pd
 from sklearn.metrics import confusion_matrix, f1_score
 from sklearn.model_selection import StratifiedKFold
 
-BASE = "result_presplit_all_examples_preprocessed_hidden256_per_dim"
+BASE = "result"
 CAL_DIR = os.path.join(BASE, "greek_calibration")
 LANGS = ["en", "zh", "combined"]
 PRIMARY = {"en": "time", "zh": "stft", "combined": "stft"}
