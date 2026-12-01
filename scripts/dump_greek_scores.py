@@ -12,7 +12,7 @@ SEEDS = [0, 1, 7, 42, 123, 555, 888, 999, 1337, 2024]
 # selected best config per source language (matches Table 1 bolded configs)
 SELECTED = {'en': 'time', 'zh': 'stft', 'combined': 'stft'}
 
-BASE = 'result_presplit_all_examples_preprocessed_hidden256_per_dim'
+BASE = 'result'
 FEATURE_DIR = os.path.join(BASE, 'extracted_features')
 MODEL_DIR   = os.path.join(BASE, 'models')
 OUT_DIR     = os.path.join(BASE, 'greek_calibration')
