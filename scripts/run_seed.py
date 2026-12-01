@@ -7,7 +7,7 @@ import subprocess
 
 SEEDS = [42, 123, 999, 7, 2024, 888, 1, 555, 1337, 0]
 
-RESULT_ROOT = "../result_presplit_all_examples_preprocessed_hidden256_per_dim"
+RESULT_ROOT = "../result"
 FEATURE_DIR = f"{RESULT_ROOT}/extracted_features"
 
 
