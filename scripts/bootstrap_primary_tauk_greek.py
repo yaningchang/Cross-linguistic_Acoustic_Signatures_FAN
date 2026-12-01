@@ -46,7 +46,7 @@ from cv_ensemble_presplit_v1 import (
     predict_ensemble_logits,
 )
 
-ROOT = "result_presplit_all_examples_preprocessed_hidden256_per_dim"
+ROOT = "result"
 FEATURE_DIR = os.path.join(ROOT, "extracted_features")
 MODEL_DIR = os.path.join(ROOT, "models")
 OUT_DIR = os.path.join(ROOT, "results_ensemble_speaker")
