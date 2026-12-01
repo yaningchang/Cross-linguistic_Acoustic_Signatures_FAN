@@ -14,7 +14,7 @@ Created by Ya-Ning Chang, 29 Nov 2026
 |------|-----------|
 | `scripts/` | MLP training/eval, bootstrap, logistic baseline, Greek calibration, hierarchical SHAP |
 | `preprocessing/preprocess_wav.py` | Demucs `htdemucs` vocal separation + 16 kHz peak normalisation |
-| `result_presplit_all_examples_preprocessed_hidden256_per_dim/` | **Bundled for reproduction:** `extracted_features/` (train/test/Greek `.pth`) |
+| `result/` | Default output folder including `extracted_features/*.pth` |
 | `aggregate_outputs/` | CSV/JSON summaries from the paper (reference to compare new runs) |
 | `requirements_reference.csv` | Python / library versions |
 
