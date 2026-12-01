@@ -7,7 +7,7 @@ from sklearn.metrics import (roc_auc_score, average_precision_score, f1_score,
                              brier_score_loss, confusion_matrix)
 from sklearn.calibration import calibration_curve
 
-BASE='result_presplit_all_examples_preprocessed_hidden256_per_dim'
+BASE='result'
 OUT=os.path.join(BASE,'greek_calibration')
 LANGS=['en','zh','combined']
 TITLE={'en':'English\u2192Greek (TD)','zh':'Chinese\u2192Greek (STFT)','combined':'Combined\u2192Greek (STFT)'}
