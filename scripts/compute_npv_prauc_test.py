@@ -18,7 +18,7 @@ from cv_ensemble_presplit_v1 import (
     predict_ensemble_logits,
 )
 
-ROOT = "result_presplit_all_examples_preprocessed_hidden256_per_dim"
+ROOT = "result"
 FEATURE_DIR = f"{ROOT}/extracted_features"
 MODEL_DIR = f"{ROOT}/models"
 OUT = f"{ROOT}/results_ensemble_speaker/detailed_speaker_results.csv"
