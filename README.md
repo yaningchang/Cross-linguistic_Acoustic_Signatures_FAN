@@ -22,7 +22,7 @@ Created by Ya-Ning Chang, 29 Nov 2026
 
 - **Original challenge WAVs** from TAUKADIAL and ADReSS-M need to be requested from their respective organisers under the corresponding data-access agreements.
 
-## Typical workflow
+## Workflow
 
 Paths below assume your shell is at the **package root**.
 
