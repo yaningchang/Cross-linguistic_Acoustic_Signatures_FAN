@@ -4,7 +4,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-RESULT_ROOT = "../result_presplit_all_examples_preprocessed_hidden256_per_dim"
+RESULT_ROOT = "../result"
 TARGET_CONFIG = "all"
 LANGUAGES = ("zh", "en", "combined")
 SEEDS = (42, 123, 999, 7, 2024, 888, 1, 555, 1337, 0)
