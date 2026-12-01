@@ -5,7 +5,7 @@ import subprocess
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 PKG_ROOT = os.path.dirname(SCRIPT_DIR)
 TRAINER = os.path.join(SCRIPT_DIR, "cv_ensemble_presplit_v1_logcurves.py")
-ANALYSIS_DIR = os.path.join(PKG_ROOT, "result_presplit_all_examples_preprocessed_hidden256_per_dim")
+ANALYSIS_DIR = os.path.join(PKG_ROOT, "result")
 FEATURE_DIR = os.path.join(ANALYSIS_DIR, "extracted_features")
 
 # Same 10 seeds as the original run_seed.py so training is reproduced exactly.
