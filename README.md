@@ -18,14 +18,6 @@ Created by Ya-Ning Chang, 29 Nov 2026
 | `aggregate_outputs/` | CSV/JSON summaries from the paper (reference to compare new runs) |
 | `requirements_reference.csv` | Python / library versions |
 
-### Bundled results
-
-| Subfolder | Contents |
-|-----------|----------|
-| `extracted_features/` | `zh_*`, `en_*`, `combined_*`, `gr_test.pth`, `normalisation_stats.pth` |
-
-Scripts expect this tree in the **package root**. New analysis outputs (e.g. `results_ensemble_speaker/`, `greek_calibration/`) are written under the same tree when you run the steps below.
-
 ## WAVs
 
 - **Original challenge WAVs** from TAUKADIAL and ADReSS-M need to be requested from their respective organisers under the corresponding data-access agreements.
@@ -38,7 +30,7 @@ Paths below assume your shell is at the **package root**.
 # Optional) Audio → features from scratch (needs TAUKADIAL and ADReSS-M challenge WAVs + feature-extraction pipeline)
 # python preprocessing/preprocess_wav.py --input path/to/recording.wav
 
-# 1) Retrain all MLPs
+# 1) Retrain all MLPs (Scripts expects `extracted_features/*.pth` in the default result folder)
 python scripts/python run_seed.py
 
 # 2) Speaker-level metrics
